@@ -5,6 +5,12 @@ version = "0.1.0"
 edition = "2021"
 description = "Unified CLI for all 12 SuperInstance metal library crates"
 
+repository = "https://github.com/SuperInstance/metal-cli"
+homepage = "https://github.com/SuperInstance/metal-cli"
+documentation = "https://docs.rs/metal-cli"
+readme = "README.md"
+keywords = ["metal", "cli", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
 sheaf-agents = { git = "https://github.com/SuperInstance/sheaf-agents-rs" }
 hodge-belief = { git = "https://github.com/SuperInstance/hodge-belief-rs" }
